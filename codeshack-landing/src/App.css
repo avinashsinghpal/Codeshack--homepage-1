@@ -1,0 +1,16 @@
+/* Custom styles for the landing page */
+
+/* Smooth page load animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Ensure smooth initial render */
+body {
+  animation: fadeIn 0.5s ease-in;
+}
